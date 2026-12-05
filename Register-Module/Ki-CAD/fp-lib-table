@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "Register-Module")(type "KiCad")(uri "${KIPRJMOD}/Register-Module.pretty")(options "")(descr "Footprints made for the register module"))
+)
