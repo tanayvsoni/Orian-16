@@ -1,0 +1,22 @@
+﻿ID,Name,Designator,Footprint,Quantity,Manufacturer Part,Manufacturer,Supplier,Supplier Part,Note
+1,74AC14,U1,SOIC-14_3.9x8.7mm_P1.27mm,1,MC74AC14DR2G,onsemi,,,Six Schmitt-trigger inverters. Cleans up the switch and the two buttons. Must be a Schmitt-trigger part (a 74AC04 will not do).
+2,74AC377SC,"U2,U3",SOIC-20W_7.5x12.8mm_P1.27mm,2,74AC377SC,onsemi,,,Octal D flip-flop. Same part as on the register module.
+3,74AC02,U4,SOIC-14_3.9x8.7mm_P1.27mm,1,MC74AC02DR2G,onsemi,,,Four NOR gates.
+4,74AC08,U5,SOIC-14_3.9x8.7mm_P1.27mm,1,SN74AC08DR,TI,LCSC,C352941,Four AND gates. Same part as on the Rev 1.0 clock module.
+5,74AC32,U6,SOIC-14_3.9x8.7mm_P1.27mm,1,SN74AC32DR,TI,LCSC,C352943,Four OR gates. Same part as on the Rev 1.0 clock module.
+6,MC74AC245DWG,U7,SOIC-20W_7.5x12.8mm_P1.27mm,1,MC74AC245DWG,onsemi,LCSC,C233590,The one clock buffer for the whole computer.
+7,10 MHz oscillator,X1,Oscillator_DIP-8,1,ECS-2100AX-100,ECS,LCSC,C2636548,Half-size can oscillator. Same part as on the Rev 1.0 clock module.
+8,White LED 0603,D1,LED_0603_1608Metric,1,KT-0603W,KENTO,LCSC,C2290,Manual clock LED. Same part as on the Rev 1.0 clock module.
+9,10kΩ,"R1,R2,R3",R_0603_1608Metric,3,0603WAF1002T5E,UNI-ROYAL,LCSC,C25804,Pull-ups for the switch and the two buttons.
+10,200Ω,"R4,R5",R_0603_1608Metric,2,0603WAF2000T5E,UNI-ROYAL,LCSC,C8218,Limits the capacitor discharge current through the buttons.
+11,1kΩ,R6,R_0603_1608Metric,1,0603WAF1001T5E,UNI-ROYAL,LCSC,C21190,LED resistor.
+12,33Ω,"R7,R8,R9,R10,R11,R12,R13,R14",R_0603_1608Metric,8,0603WAF330JT5E,UNI-ROYAL,,,"One in series with each clock output. 1%, 0603."
+13,100nF,"C1,C2,C3,C4,C5,C6,C7,C8,C9",C_0603_1608Metric,9,CC0603KRX7R9BB104,YAGEO,LCSC,C14663,"C1-C7 one per chip, C8 oscillator, C9 run/manual switch debounce."
+14,1uF,C10,C_0603_1608Metric,1,CL10A105KB8NNNC,SAMSUNG,LCSC,C15849,STEP button debounce (10 ms with 10k).
+15,10uF,"C11,C12,C13",C_0603_1608Metric,3,CL10A106KP8NNNC,SAMSUNG,,,"C11 reset and power-on delay (100 ms with 10k). C12, C13 bulk. X5R, 10 V, 0603."
+16,"DIP switch, 1 position",SW1,SW_DIP_SPSTx01_Slide_9.78x4.72mm_W7.62mm_P2.54mm,1,,,,,"RUN / MANUAL. Through-hole slide DIP switch, 2 pins 7.62 mm apart. ON = manual."
+17,Push button 6 x 6 mm,"SW2,SW3",SW_PUSH_6mm,2,,,,,"SW2 STEP, SW3 RESET. Standard 4-pin through-hole tactile switch (Omron B3F size), pins 6.5 x 4.5 mm."
+18,DC jack 5.5 x 2.1 mm,J4,BarrelJack_Horizontal,1,PJ-002A,CUI,LCSC,C3096082,"5 V in, centre positive. Check the pin positions against the KiCad footprint before ordering boards."
+19,Pin header 2x8,J1,PinHeader_2x08_P2.54mm_Vertical,1,,,,,"J1 clock out: odd pins CLK1-CLK8, even pins GND."
+20,Pin header 2x2,J2,PinHeader_2x02_P2.54mm_Vertical,1,,,,,"J2 reset out: pin 1 RST, pin 3 RST#, pins 2 and 4 GND."
+21,Pin header 2x4,J3,PinHeader_2x04_P2.54mm_Vertical,1,,,,,"J3 power: pins 1-4 +5 V, pins 5-8 GND."

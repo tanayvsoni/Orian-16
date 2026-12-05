@@ -1,0 +1,22 @@
+@"
+# KiCad history
+.history/
+
+# KiCad backups
+*-backups/
+*.bak
+
+# KiCad local preferences
+*.kicad_prl
+
+# KiCad lock files
+~*.lck
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Windows files
+Thumbs.db
+Desktop.ini
+"@ | Add-Content -Encoding utf8 .gitignore
